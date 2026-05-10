@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style>
+        .hero-section {
+            background: linear-gradient(to right, #fff8f2, #fdfdfd);
+            border-radius: 20px;
+            height: 500px;
+        }
+
+        .hero-img {
+            width: 100%;
+            border-radius: 20px;
+            object-fit: cover;
+        }
+
+        .hero-btn {
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-weight: 600;
+        }
+
+        .hero-title {
+            color: #b8860b;
+        }
+
+        .about-section {
+            background-color: #fff8f2;
+            border-radius: 20px;
+        }
+
+        .about-img {
+            width: 100%;
+            border-radius: 20px;
+            object-fit: cover;
+        }
+
+        .about-title {
+            color: #b8860b;
+            font-weight: bold;
+        }
+
+        .about-btn {
+            padding: 10px 28px;
+            border-radius: 30px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+
+<body>
+    <div class="container my-5">
+        <header class="d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom"> <a href="/"
+                class="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none"> <svg
+                    class="bi me-2" width="40" height="32" aria-hidden="true">
+                    <use xlink:href="#bootstrap"></use>
+                </svg> <span class="fs-4">
+                    Cake X Store
+                </span> </a>
+            <ul class="nav nav-pills">
+                <li class="nav-item"><a href="#" class="nav-link active" aria-current="page">Home</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Product</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Contact</a></li>
+            </ul>
+        </header>
+    </div>
+
+    <div class="container my-5 ">
+        <div class="row align-items-center hero-section shadow-lg p-4 p-lg-5">
+
+            <div class="col-lg-6 col-md-12 mb-4 mb-lg-0">
+                <h1 class="display-4 fw-bold hero-title">
+                    Sweet Moments, Baked Fresh
+                </h1>
+
+                <p class="lead text-secondary mt-4">
+                    Indulge in handcrafted cakes made with the finest ingredients, baked fresh daily to turn every
+                    moment into a celebration. From elegant birthday creations to rich chocolate delights and custom
+                    designer cakes, our bakery brings sweetness, style, and unforgettable flavor to every bite.
+                </p>
+
+
+                <div class="mt-4">
+                    <a href="#" class="btn btn-warning hero-btn me-3">
+                        Shop Now
+                    </a>
+
+                    <a href="#" class="btn btn-outline-dark hero-btn">
+                        Explore Collection
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-lg-6 col-md-12 text-center">
+                <img src="https://images.unsplash.com/photo-1660383534593-6b5221ab80d2?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    alt="Jewelry Store" class="img-fluid hero-img shadow" />
+            </div>
+
+        </div>
+    </div>
+    <div class="container my-5">
+        <div class="row align-items-center about-section shadow-lg p-4 p-lg-5">
+
+            <div class="col-lg-6 col-md-12 mb-4 mb-lg-0">
+                <img src="https://images.unsplash.com/photo-1595144780677-6d0b5abbd089?q=80&w=1143&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    alt="Jewelry Store" class="img-fluid about-img shadow" />
+            </div>
+
+            <div class="col-lg-6 col-md-12">
+                <h2 class="display-5 about-title">
+                    About our Cake store.
+                </h2>
+
+                <p class="lead text-secondary mt-4">
+                    At our cake store, we believe every celebration deserves something special. With a passion for
+                    baking and creativity, we craft fresh, delicious cakes using premium ingredients and timeless
+                    recipes. From birthdays and weddings to everyday sweet cravings, our goal is to bring joy through
+                    beautifully designed cakes that taste as amazing as they look.
+                </p>
+
+
+
+                <div class="mt-4">
+                    <a href="#" class="btn btn-warning about-btn">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <div class="container my-5 py-5">
+
+        <h2 class="text-center mb-5">Our Products</h2>
+
+        <div class="row g-4" id="products"></div>
+
+    </div>
+
+
+
+    <div class="container my-5 py-5">
+        <div class="row align-items-center about-section shadow-lg p-4 p-lg-5">
+
+            <div class="col-lg-6 col-md-12 mb-4 mb-lg-0">
+                <img src="https://plus.unsplash.com/premium_photo-1661266841331-e2169199de65?q=80&w=1167&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                    alt="Jewelry Store" class="img-fluid about-img shadow" />
+            </div>
+
+            <div class="col-lg-6 col-md-12">
+                <h2 class="display-5 about-title">
+                    Our Promise of Quality
+                </h2>
+
+                <p class="lead text-secondary mt-4">
+                    Every cake we create is a reflection of our commitment to quality, freshness, and care. We carefully
+                    select the finest ingredients and bake with attention to detail to ensure every bite is soft, rich,
+                    and full of flavor. Whether it’s a custom celebration cake or a simple treat, we promise
+                    consistency, taste, and a delightful experience every time.
+                </p>
+
+
+                <div class="mt-4">
+                    <a href="#" class="btn btn-warning about-btn">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <div class="container my-5 py-5">
+        <footer class="py-3 my-4">
+            <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+                <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Home</a></li>
+                <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Features</a></li>
+                <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Pricing</a></li>
+                <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">FAQs</a></li>
+                <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">About</a></li>
+            </ul>
+            <p class="text-center text-body-secondary">© 2026 Company, Inc</p>
+        </footer>
+    </div>
+
+
+    <script>
+
+        const products = [
+
+            {
+                id: 1,
+                name: "Smart Watch",
+                description: "Stylish and modern smartwatch with fitness tracking.",
+                price: "$99",
+                image: "https://images.unsplash.com/photo-1702744382319-20efefc9dc19?q=80&w=687&auto=format&fit=crop",
+                button: "primary"
+            },
+
+            {
+                id: 2,
+                name: "Wireless Headphones",
+                description: "High-quality sound with noise cancellation feature.",
+                price: "$120",
+                image: "https://images.unsplash.com/photo-1608830597604-619220679440?q=80&w=687&auto=format&fit=crop",
+                button: "success"
+            },
+
+            {
+                id: 3,
+                name: "Running Shoes",
+                description: "Comfortable and lightweight shoes for daily running.",
+                price: "$85",
+                image: "https://images.unsplash.com/photo-1623428454614-abaf00244e52?q=80&w=687&auto=format&fit=crop",
+                button: "danger"
+            },
+
+            {
+                id: 4,
+                name: "Gaming Mouse",
+                description: "RGB gaming mouse with ultra-fast response time.",
+                price: "$45",
+                image: "https://images.unsplash.com/photo-1549572189-dddb1adf739b?q=80&w=691&auto=format&fit=crop",
+                button: "dark"
+            }
+
+        ];
+
+
+        const productsDiv = document.getElementById("products");
+
+
+        products.map(function (product) {
+
+            productsDiv.innerHTML += `
+
+        <div class="col-lg-3 col-md-6 col-sm-12">
+
+            <div class="card product-card h-100 shadow">
+
+                <img
+                    src="${product.image}"
+                    class="card-img-top"
+                    alt="Product"
+                    style="height:250px; object-fit:cover;"
+                >
+
+                <div class="card-body text-center">
+
+                    <h5 class="card-title">
+                        ${product.name}
+                    </h5>
+
+                    <p class="card-text">
+                        ${product.description}
+                    </p>
+
+                    <div class="price mb-3 fw-bold">
+                        ${product.price}
+                    </div>
+
+                    <button class="btn btn-${product.button} w-100">
+                        Buy Now
+                    </button>
+
+                    <button
+                        class="btn btn-outline-dark w-100 mt-2"
+                        onclick="openProduct(${product.id})"
+                    >
+                        Details
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        `;
+
+        });
+
+
+        function openProduct(id) {
+
+            window.location.href = "product.html?id=" + id;
+
+        }
+
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
